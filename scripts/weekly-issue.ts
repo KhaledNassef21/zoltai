@@ -258,6 +258,8 @@ function buildDraft(articles: ArticleInfo[]): WeeklyDraft {
     ${blocks}
     ${moreBlock}
     ${tipBlock}
+    <p style="color: #a1a1aa; line-height: 1.6; margin: 0 0 8px 0;">Our guides are researched and drafted with AI from each tool's official website and public information. We don't run hands-on tests of every tool.</p>
+    <p style="color: #a1a1aa; line-height: 1.6; margin: 0 0 16px 0;">Some guides on Zoltai may include affiliate links, and each guide has its own disclosure.</p>
     <p style="color: #a1a1aa; line-height: 1.8; margin: 0;">See you next week,<br/>The Zoltai team</p>`;
 
   return {
