@@ -4,7 +4,8 @@ import { useLang } from "./providers";
 
 /**
  * TrustSignals — reassurance band placed near CTAs & purchase points.
- * Conveys: risk-free trial, privacy, endorsement, active community.
+ * Only claims that are true for this site: HTTPS, disclosed affiliate
+ * links, free content, and a reminder to check current pricing.
  *
  * Variants:
  *  - "bar"     thin inline row (use above/below an affiliate button)
@@ -25,7 +26,7 @@ export function TrustSignals({ variant = "grid" }: TrustSignalsProps) {
       desc: t("trust.secure.desc"),
     },
     {
-      icon: "💯",
+      icon: "🔗",
       title: t("trust.guarantee.title"),
       desc: t("trust.guarantee.desc"),
     },
@@ -35,7 +36,7 @@ export function TrustSignals({ variant = "grid" }: TrustSignalsProps) {
       desc: t("trust.instant.desc"),
     },
     {
-      icon: "🤝",
+      icon: "🔎",
       title: t("trust.trusted.title"),
       desc: t("trust.trusted.desc"),
     },
@@ -61,13 +62,10 @@ export function TrustSignals({ variant = "grid" }: TrustSignalsProps) {
           <span>🔒</span> {t("trust.badge.ssl")}
         </span>
         <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-accent/30 bg-accent/10 text-accent-light text-xs font-medium">
-          <span>✓</span> {t("trust.badge.verified")}
-        </span>
-        <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-300 text-xs font-medium">
-          <span>💯</span> {t("trust.badge.moneyback")}
+          <span>🔗</span> {t("trust.badge.disclosed")}
         </span>
         <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-300 text-xs font-medium">
-          <span>⭐</span> {t("trust.badge.rated")}
+          <span>📖</span> {t("trust.badge.free")}
         </span>
       </div>
     );

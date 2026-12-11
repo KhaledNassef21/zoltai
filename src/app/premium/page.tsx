@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Testimonials, StatsCounter } from "@/components/social-proof";
 
 interface UserData {
   id: string;
@@ -170,13 +169,6 @@ export default function PremiumPage() {
         </div>
       </section>
 
-      {/* Trust Stats */}
-      <section className="py-8 px-4 border-t border-card-border">
-        <div className="max-w-5xl mx-auto">
-          <StatsCounter />
-        </div>
-      </section>
-
       {/* Features */}
       <section className="py-16 px-4 border-t border-card-border">
         <div className="max-w-5xl mx-auto">
@@ -265,19 +257,6 @@ export default function PremiumPage() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-4 border-t border-card-border">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-center mb-4">
-            What Our Community Says
-          </h2>
-          <p className="text-zinc-400 text-center mb-10">
-            Real feedback from readers who use Zoltai
-          </p>
-          <Testimonials />
         </div>
       </section>
 

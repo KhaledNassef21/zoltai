@@ -136,7 +136,7 @@ export default function EarnPage() {
             Top 10 AI Tools for <span className="gradient-text">Productivity & Growth</span>
           </h2>
           <p className="text-zinc-400 text-center mb-12 max-w-2xl mx-auto">
-            Hand-picked and tested. These tools offer the best value for beginners and professionals alike.
+            Hand-picked from each tool&apos;s official information. Check current pricing on the tool&apos;s own site.
           </p>
 
           <div className="space-y-6">
@@ -220,7 +220,7 @@ export default function EarnPage() {
             Ready to <span className="gradient-text">Get Started</span>?
           </h2>
           <p className="text-zinc-400 mb-8">
-            Join thousands who are already boosting their productivity with AI. Get our weekly tips and tool reviews.
+            Get our weekly tips and tool reviews.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link
@@ -245,8 +245,9 @@ export default function EarnPage() {
           <p className="text-xs text-zinc-600 text-center">
             <strong className="text-zinc-500">Affiliate Disclosure:</strong> Some
             links on this page are affiliate links. We may earn a commission if
-            you sign up through our link, at no extra cost to you. We only
-            recommend tools we have personally reviewed and believe provide value.
+            you sign up through our link, at no extra cost to you. Our articles
+            are researched and drafted with AI from each tool&apos;s official
+            information.
           </p>
           <p className="text-xs text-zinc-600 text-center">
             <strong className="text-zinc-500">Disclaimer:</strong> Results vary

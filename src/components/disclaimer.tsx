@@ -31,8 +31,9 @@ export function Disclaimer({ variant = "full" }: DisclaimerProps) {
       <p className="text-xs text-zinc-600 leading-relaxed">
         <strong className="text-zinc-500">Affiliate Disclosure:</strong> Some
         links on this page are affiliate links. We may earn a commission if you
-        sign up through our link, at no extra cost to you. We only recommend
-        tools we have personally reviewed and believe provide genuine value.
+        sign up through our link, at no extra cost to you. Our articles are
+        researched and drafted with AI from each tool&apos;s official
+        information, so always check current pricing on the tool&apos;s own site.
       </p>
     );
   }
@@ -53,9 +54,11 @@ export function Disclaimer({ variant = "full" }: DisclaimerProps) {
           <strong className="text-zinc-500">Affiliate Disclosure:</strong> Some
           links on this site are affiliate links. This means we may earn a
           commission if you make a purchase through our link, at no additional
-          cost to you. We only recommend products and services that we have
-          personally evaluated and believe provide real value to our readers.
-          Our editorial content is not influenced by affiliate partnerships.
+          cost to you. Our articles are researched and drafted with AI, using
+          each tool&apos;s official website and public information (see our
+          About page). Prices, plans and features change often, so always
+          confirm the current details on the tool&apos;s own site before you
+          buy.
         </p>
         <p className="text-xs text-zinc-600 leading-relaxed">
           <strong className="text-zinc-500">No Financial Advice:</strong> Nothing
