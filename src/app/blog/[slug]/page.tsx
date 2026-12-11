@@ -204,9 +204,9 @@ export default async function BlogPost({ params }: Props) {
       ) : null}
       {(post.affiliateLinks.length > 0 || relevantTools.some((t) => t.affiliateUrl)) && (
         <p className="text-xs text-zinc-500 -mt-4 mb-6">
-          Affiliate disclosure: Zoltai is an independent affiliate of tools
-          mentioned on this page (including ElevenLabs) and may earn a
-          commission if you sign up through links here, at no extra cost to you.
+          Affiliate disclosure: some links on this page are affiliate links.
+          Zoltai may earn a commission if you sign up through them, at no extra
+          cost to you.
         </p>
       )}
 

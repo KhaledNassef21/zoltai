@@ -4,10 +4,9 @@ import Link from "next/link";
 import { useLang } from "@/components/providers";
 import { BlogCard } from "@/components/blog-card";
 import { LeadMagnet } from "@/components/lead-magnet";
-import { StatsCounter, Testimonials } from "@/components/social-proof";
+import { StatsCounter } from "@/components/social-proof";
 import { HowItWorks } from "@/components/how-it-works";
 import { FAQAccordion } from "@/components/faq-accordion";
-import { FeaturedExperts } from "@/components/featured-experts";
 import { NewsletterHero } from "@/components/newsletter-hero";
 import { TrustSignals } from "@/components/trust-signals";
 import type { Post } from "@/lib/blog";
@@ -25,9 +24,11 @@ interface Tool {
 export function HomeContent({
   posts,
   featured,
+  stats,
 }: {
   posts: Post[];
   featured: Tool[];
+  stats: { toolsCount: number; guidesCount: number; categoriesCount: number };
 }) {
   const { t, dir } = useLang();
 
@@ -101,12 +102,12 @@ export function HomeContent({
         </div>
       </section>
 
-      {/* Trust Stats (moved up for immediate credibility) */}
+      {/* Site stats — real counts from the tools list and articles */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-        <StatsCounter />
+        <StatsCounter {...stats} />
       </section>
 
-      {/* Trust badges — privacy + guarantee + instant access + social proof */}
+      {/* Trust badges — only claims that are true for this site */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-4">
         <TrustSignals variant="badges" />
       </section>
@@ -204,19 +205,6 @@ export function HomeContent({
             <p className="text-lg">{t("section.comingSoon")}</p>
           </div>
         )}
-      </section>
-
-      {/* Featured Experts — mentor-style cards */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-card-border">
-        <FeaturedExperts />
-      </section>
-
-      {/* Testimonials Carousel */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
-        <h2 className="text-2xl sm:text-3xl font-bold text-center mb-10">
-          {t("testimonials.title")}
-        </h2>
-        <Testimonials />
       </section>
 
       {/* FAQ Accordion */}

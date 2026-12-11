@@ -59,8 +59,8 @@ export default function AboutPage() {
         <h2>What We Cover</h2>
         <ul>
           <li>
-            <strong>AI Tool Reviews &amp; Comparisons</strong> — Honest, in-depth
-            reviews with free trials and deals
+            <strong>AI Tool Guides &amp; Comparisons</strong> — Overviews of
+            what each tool does, who it suits, and what it costs
           </li>
           <li>
             <strong>Practical AI Strategies</strong> — Step-by-step guides to
@@ -82,10 +82,13 @@ export default function AboutPage() {
 
         <h2>How It Works</h2>
         <p>
-          Our content pipeline is powered by AI itself. We use Claude to research
-          trending topics and generate high-quality articles, optimize for SEO
-          automatically, and publish daily — ensuring you always have fresh,
-          actionable content to learn from.
+          Our articles are researched and drafted with AI, based on each
+          tool&apos;s official website and public information, and published
+          regularly. We don&apos;t run hands-on lab tests of every tool, so
+          prices, plans and features can change after an article is
+          published. Always check the current details on the tool&apos;s own
+          site before you buy. Some links are affiliate links, which means we
+          may earn a commission at no extra cost to you.
         </p>
 
         <h2>Join the Community</h2>

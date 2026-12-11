@@ -84,7 +84,7 @@ export function BottomArticleCTA({
         Ready to Explore AI Tools?
       </h3>
       <p className="text-zinc-400 text-sm mb-6 max-w-md mx-auto">
-        Join thousands of people using AI tools to boost their productivity. See our
+        Boost your productivity with AI tools. See our
         top-rated tools with step-by-step guides.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">

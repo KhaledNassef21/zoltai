@@ -86,8 +86,9 @@ export default function TermsOfService() {
             </li>
             <li>There is no additional cost to you</li>
             <li>
-              We only recommend tools we have personally reviewed and believe
-              provide genuine value
+              Our articles are researched and drafted with AI from each
+              tool&apos;s official information, so always confirm current
+              pricing on the tool&apos;s own site
             </li>
             <li>
               Affiliate relationships do not influence our editorial content or

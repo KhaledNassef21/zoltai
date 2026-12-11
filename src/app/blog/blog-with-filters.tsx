@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
-import { useSearchParams } from "next/navigation";
+import { useState, useMemo, useSyncExternalStore } from "react";
 import { BlogCard } from "@/components/blog-card";
 import type { Post } from "@/lib/blog";
 
@@ -10,10 +9,23 @@ interface BlogWithFiltersProps {
   allTags: string[];
 }
 
+function noopSubscribe() {
+  return () => {};
+}
+
 export function BlogWithFilters({ posts, allTags }: BlogWithFiltersProps) {
-  const searchParams = useSearchParams();
-  const urlTag = searchParams.get("tag");
-  const [activeTag, setActiveTag] = useState<string | null>(urlTag);
+  // The full list is rendered on the server so search engines see every
+  // article. A ?tag= filter in the URL is applied after the page loads.
+  const urlTag = useSyncExternalStore(
+    noopSubscribe,
+    () => new URLSearchParams(window.location.search).get("tag"),
+    () => null
+  );
+  // undefined = the reader hasn't picked a tag yet, so follow the URL
+  const [pickedTag, setActiveTag] = useState<string | null | undefined>(
+    undefined
+  );
+  const activeTag = pickedTag === undefined ? urlTag : pickedTag;
 
   const filteredPosts = useMemo(() => {
     if (!activeTag) return posts;

@@ -79,13 +79,12 @@ const translations: Record<string, Record<Lang, string>> = {
   },
 
   // Testimonials
-  "testimonials.title": { en: "What Our Readers Say", ar: "ماذا يقول قراؤنا" },
 
   // Community
   "community.title": { en: "Join Our Community", ar: "انضم لمجتمعنا" },
   "community.desc": {
-    en: "Connect with thousands of AI enthusiasts learning AI skills.",
-    ar: "\u062a\u0648\u0627\u0635\u0644 \u0645\u0639 \u0622\u0644\u0627\u0641 \u0627\u0644\u0645\u0647\u062a\u0645\u064a\u0646 \u0628\u062a\u0639\u0644\u0645 \u0645\u0647\u0627\u0631\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a.",
+    en: "Follow along for new AI tool reviews and practical tips.",
+    ar: "تابعنا لمراجعات أدوات AI الجديدة ونصائح عملية.",
   },
 
   // Footer
@@ -135,43 +134,11 @@ const translations: Record<string, Record<Lang, string>> = {
   // Stats
   "stats.tools": { en: "AI Tools Reviewed", ar: "أداة AI تم مراجعتها" },
   "stats.guides": { en: "In-Depth Guides", ar: "دليل متعمق" },
-  "stats.readers": { en: "Monthly Readers", ar: "قارئ شهرياً" },
-  "stats.rating": { en: "Average Rating", ar: "متوسط التقييم" },
+  "stats.categories": { en: "Tool Categories", ar: "فئة أدوات" },
 
   // Testimonials
-  "testimonial.1.name": { en: "Sarah M.", ar: "سارة م." },
-  "testimonial.1.role": { en: "Freelance Writer", ar: "كاتبة مستقلة" },
-  "testimonial.1.text": {
-    en: "Zoltai helped me discover AI writing tools I didn't know existed. My workflow is completely different now — I'm more productive than ever.",
-    ar: "Zoltai ساعدني أكتشف أدوات كتابة بالذكاء الاصطناعي ما كنتش أعرفها. شغلي اتغير تماماً — إنتاجيتي زادت جداً.",
-  },
-  "testimonial.2.name": { en: "Ahmed K.", ar: "أحمد ك." },
-  "testimonial.2.role": { en: "Marketing Specialist", ar: "متخصص تسويق" },
-  "testimonial.2.text": {
-    en: "The tool comparisons are genuinely helpful. Instead of spending hours researching, I found exactly what I needed for my team in minutes.",
-    ar: "مقارنات الأدوات مفيدة فعلاً. بدل ما أقعد ساعات أبحث، لقيت اللي محتاجه لفريقي في دقائق.",
-  },
-  "testimonial.3.name": { en: "Jessica L.", ar: "جيسيكا ل." },
-  "testimonial.3.role": { en: "Content Creator", ar: "صانعة محتوى" },
-  "testimonial.3.text": {
-    en: "Finally a site that reviews AI tools honestly without the hype. The guides are practical and beginner-friendly. Highly recommend.",
-    ar: "أخيراً موقع بيراجع أدوات AI بصدق من غير مبالغة. الأدلة عملية وسهلة للمبتدئين. أنصح بيه جداً.",
-  },
 
   // Testimonials (extended)
-  "testimonial.user": { en: "user", ar: "مستخدم" },
-  "testimonial.4.name": { en: "Mohamed H.", ar: "محمد ح." },
-  "testimonial.4.role": { en: "Product Manager", ar: "مدير منتج" },
-  "testimonial.4.text": {
-    en: "I found Claude through Zoltai's comparison guide. The pricing breakdown and real use cases saved me weeks of trial-and-error for my team.",
-    ar: "لقيت Claude عن طريق دليل المقارنة في Zoltai. مقارنة الأسعار وحالات الاستخدام الحقيقية وفرتلي أسابيع من التجربة والخطأ لفريقي.",
-  },
-  "testimonial.5.name": { en: "Omar F.", ar: "عمر ف." },
-  "testimonial.5.role": { en: "Indie Developer", ar: "مطور مستقل" },
-  "testimonial.5.text": {
-    en: "The Cursor vs Copilot guide was exactly what I needed. Made my decision in 10 minutes and I've been shipping faster ever since.",
-    ar: "مقارنة Cursor مع Copilot كانت بالظبط اللي محتاجه. اتخذت قراري في 10 دقايق وبقى شغلي أسرع من ساعتها.",
-  },
 
   // How It Works (Phase 2)
   "how.badge": { en: "GET STARTED IN MINUTES", ar: "ابدأ في دقائق" },
@@ -185,8 +152,8 @@ const translations: Record<string, Record<Lang, string>> = {
   },
   "how.s1.title": { en: "Discover Tools", ar: "اكتشف الأدوات" },
   "how.s1.desc": {
-    en: "Browse 24+ curated AI tools across writing, design, code, marketing, and more — each tested and reviewed.",
-    ar: "تصفح أكثر من 24 أداة AI مختارة في الكتابة، التصميم، البرمجة، التسويق وغيرها — كلها متجربة ومُراجعة.",
+    en: "Browse curated AI tools across writing, design, code, marketing, and more, each with what it does and what it costs.",
+    ar: "تصفح أدوات AI مختارة في الكتابة، التصميم، البرمجة، التسويق وغيرها، مع شرح لكل أداة وسعرها.",
   },
   "how.s2.title": { en: "Compare Fairly", ar: "قارن بحياد" },
   "how.s2.desc": {
@@ -252,8 +219,8 @@ const translations: Record<string, Record<Lang, string>> = {
     ar: "مراجعاتكم صادقة فعلاً رغم استخدام روابط إحالة؟",
   },
   "faq.a5": {
-    en: "100%. Our reputation depends on honest reviews — misleading readers would kill the site. We call out weaknesses, skip tools that don't deliver, and recommend free alternatives whenever possible. Affiliate income never changes our opinion.",
-    ar: "100%. سمعتنا متوقفة على المصداقية — خداع القراء هيقضي على الموقع. بنوضح العيوب، وبنتجاهل الأدوات الضعيفة، وبننصح بالبدائل المجانية كل ما قدرنا. العمولات مش بتغير رأينا أبداً.",
+    en: "We try to be. Our articles are researched and drafted with AI from each tool's official information, we point out weaknesses, and we suggest free alternatives where they exist. Affiliate links never change the price you pay, and you should always confirm current pricing on the tool's own site.",
+    ar: "بنحاول نكون كده. مقالاتنا بتتجهز وتتكتب بمساعدة AI من المعلومات الرسمية لكل أداة، وبنوضح العيوب، وبنقترح بدائل مجانية لما تكون موجودة. روابط الأفلييت مش بتغير السعر اللي بتدفعه، واتأكد دايماً من السعر الحالي على موقع الأداة نفسها.",
   },
   "faq.q6": {
     en: "Can I suggest a tool or topic for you to review?",
@@ -265,36 +232,6 @@ const translations: Record<string, Record<Lang, string>> = {
   },
 
   // Featured Experts (Phase 3)
-  "experts.badge": { en: "MEET THE POWER USERS", ar: "تعرف على المحترفين" },
-  "experts.title": {
-    en: "Real People Using AI Tools",
-    ar: "ناس حقيقيين بيستخدموا الأدوات",
-  },
-  "experts.desc": {
-    en: "Learn from creators, marketers, and developers who use these AI tools daily to 10x their output.",
-    ar: "تعلم من صُنّاع محتوى ومسوقين ومطورين بيستخدموا الأدوات دي يومياً لمضاعفة إنتاجيتهم.",
-  },
-  "experts.cta": { en: "Read Their Stories", ar: "اقرأ قصصهم" },
-  "expert.yearsExp": { en: "Years exp.", ar: "سنوات خبرة" },
-  "expert.tools": { en: "AI tools", ar: "أداة AI" },
-  "expert.1.name": { en: "Aisha M.", ar: "عائشة م." },
-  "expert.1.role": { en: "Senior Content Writer", ar: "كاتبة محتوى أولى" },
-  "expert.1.expertise": {
-    en: "Uses Jasper & Claude daily to ship 50+ articles/month for SaaS clients.",
-    ar: "بتستخدم Jasper و Claude يومياً علشان تنجز 50+ مقالة شهرياً لعملاء SaaS.",
-  },
-  "expert.2.name": { en: "Ryan K.", ar: "ريان ك." },
-  "expert.2.role": { en: "Freelance Designer", ar: "مصمم مستقل" },
-  "expert.2.expertise": {
-    en: "Midjourney + Canva AI power-user — cut client turnaround time by 60%.",
-    ar: "محترف Midjourney و Canva AI — قلّل وقت تسليم العملاء بنسبة 60%.",
-  },
-  "expert.3.name": { en: "Leo S.", ar: "ليو س." },
-  "expert.3.role": { en: "Indie SaaS Builder", ar: "مطور SaaS مستقل" },
-  "expert.3.expertise": {
-    en: "Ships full MVPs in a weekend using Cursor, Bolt.new, and Copilot together.",
-    ar: "بيطلق منتجات MVP كاملة في ويكند باستخدام Cursor و Bolt.new و Copilot مع بعض.",
-  },
 
   // Newsletter Hero (Phase 3)
   "newsletterHero.badge": { en: "WEEKLY AI INSIGHTS", ar: "نشرة أسبوعية" },
@@ -334,12 +271,6 @@ const translations: Record<string, Record<Lang, string>> = {
   },
 
   // Recent Activity notifications
-  "activity.1": { en: "Someone from Cairo just subscribed to the newsletter", ar: "حد من القاهرة لسه اشترك في النشرة البريدية" },
-  "activity.2": { en: "A reader just downloaded the free AI tools guide", ar: "قارئ لسه حمّل دليل أدوات AI المجاني" },
-  "activity.3": { en: "Someone from London just explored the tools directory", ar: "حد من لندن لسه استكشف دليل الأدوات" },
-  "activity.4": { en: "A new reader just joined from a Google search", ar: "قارئ جديد لسه انضم من بحث جوجل" },
-  "activity.5": { en: "Someone just bookmarked the ChatGPT guide", ar: "حد لسه حفظ دليل ChatGPT" },
-  "activity.justNow": { en: "Just now", ar: "الآن" },
 
   // Trust Signals (Monetization Phase 4)
   "trust.secure.title": { en: "Secure & Private", ar: "آمن ومحمي" },
@@ -347,25 +278,24 @@ const translations: Record<string, Record<Lang, string>> = {
     en: "SSL-encrypted. We never share your email with third parties.",
     ar: "تشفير SSL. إيميلك مش بيتشارك مع أي طرف تاني.",
   },
-  "trust.guarantee.title": { en: "Risk-Free Trial", ar: "تجربة بدون مخاطرة" },
+  "trust.guarantee.title": { en: "Affiliate Links Disclosed", ar: "روابط الأفلييت واضحة" },
   "trust.guarantee.desc": {
-    en: "Every tool we recommend comes with a free trial or money-back guarantee.",
-    ar: "كل أداة بنرشحها ليها تجربة مجانية أو ضمان استرداد فلوسك.",
+    en: "We tell you when a link can earn us a commission. It never changes the price you pay.",
+    ar: "بنقولك لما يكون الرابط ممكن يجيب لنا عمولة، ومش بيغيّر السعر اللي بتدفعه.",
   },
   "trust.instant.title": { en: "Instant Access", ar: "وصول فوري" },
   "trust.instant.desc": {
     en: "No waitlists. Start using these AI tools in under 60 seconds.",
     ar: "بدون قوائم انتظار. ابدأ تستخدم الأدوات في أقل من 60 ثانية.",
   },
-  "trust.trusted.title": { en: "Trusted by 10,000+", ar: "اعتمد عليه 10,000+" },
+  "trust.trusted.title": { en: "Check Before You Buy", ar: "اتأكد قبل ما تشتري" },
   "trust.trusted.desc": {
-    en: "Join thousands of creators, marketers, and developers leveling up with AI.",
-    ar: "انضم لآلاف صُنّاع المحتوى والمسوقين والمطورين اللي بيطوروا شغلهم بالذكاء الاصطناعي.",
+    en: "Prices and plans change often. Always confirm current pricing on the tool's own site.",
+    ar: "الأسعار والباقات بتتغير كتير، فاتأكد دايماً من السعر الحالي على موقع الأداة نفسها.",
   },
-  "trust.badge.ssl": { en: "SSL Secured", ar: "محمي بـ SSL" },
-  "trust.badge.verified": { en: "Verified Reviews", ar: "مراجعات موثقة" },
-  "trust.badge.moneyback": { en: "Money-Back Guarantee", ar: "ضمان استرداد" },
-  "trust.badge.rated": { en: "4.8/5 Rated", ar: "تقييم 4.8/5" },
+  "trust.badge.ssl": { en: "HTTPS Secured", ar: "محمي بـ HTTPS" },
+  "trust.badge.disclosed": { en: "Affiliate Links Disclosed", ar: "روابط الأفلييت واضحة" },
+  "trust.badge.free": { en: "Free Articles", ar: "مقالات مجانية" },
 };
 
 const LangContext = createContext<LangContextType>({

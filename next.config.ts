@@ -5,13 +5,12 @@ import type { NextConfig } from "next";
  *
  * `images.remotePatterns` — whitelist of external hostnames allowed to be
  * optimized by the built-in Image Optimization API. Keeps `<Image>` usage
- * safe (prevents SSRF-style abuse) while still letting our placeholder
- * avatars + CDN hosts work without needing `unoptimized`.
+ * safe (prevents SSRF-style abuse) while still letting our CDN hosts
+ * work without needing `unoptimized`.
  */
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "i.pravatar.cc" },
       { protocol: "https", hostname: "files.catbox.moe" },
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "image.pollinations.ai" },
