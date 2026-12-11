@@ -283,6 +283,27 @@
           "type": "host",
           "value": "zoltai.org"
         }
+      ],
+      "missing": [
+        {
+          "type": "query",
+          "key": "tag"
+        }
+      ]
+    },
+    {
+      "source": "/blog",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ],
+      "has": [
+        {
+          "type": "query",
+          "key": "tag"
+        }
       ]
     },
     {
